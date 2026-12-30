@@ -1,0 +1,8 @@
+{
+  "name": "Remix Vela",
+  "description": "Navegador Android nativo leve e focado em privacidade, com WebView real, bloqueio de rastreadores, abas em grade, histórico, favoritos e downloads reais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

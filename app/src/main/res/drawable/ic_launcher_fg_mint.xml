@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left sail (Brisa mint) -->
+    <path
+        android:fillColor="#86F2E4"
+        android:pathData="M51.76,33.46 L51.76,59.22 L40.00,59.22 Q42.80,44.66 51.76,33.46 Z" />
+    <!-- Right sail (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54.56,30.10 L54.56,59.22 L68.56,59.22 Q66.32,42.42 54.56,30.10 Z" />
+    <!-- Hull (Ice blue) -->
+    <path
+        android:fillColor="#D6E4F7"
+        android:pathData="M36.08,62.58 L71.92,62.58 Q66.32,70.42 54.00,70.42 Q41.68,70.42 36.08,62.58 Z" />
+    <!-- Wave -->
+    <path
+        android:pathData="M32.72,74.34 C42.80,69.86 51.20,78.26 61.84,74.90 Q69.12,72.66 75.28,74.34"
+        android:strokeColor="#00A89A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+</vector>
