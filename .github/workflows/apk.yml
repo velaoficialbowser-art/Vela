@@ -115,7 +115,7 @@ jobs:
               edit(main, r"VelaAppRoot\(viewModel = viewModel\)\n",
                    "VelaAppRoot(viewModel = viewModel)\n                UpdateChecker()\n")
           gradle = root / "app/build.gradle.kts"
-          edit(gradle, r"applicationId = .*", 'applicationId = "com.aistudio.velabrowser.kqzmpn"')
+          edit(gradle, r"applicationId = .*", 'applicationId = "com.aistudio.velabrowser.novo"')
           edit(gradle, r"versionCode = .*", 'versionCode = System.getenv("VERSION_CODE").toInt()')
           edit(gradle, r"versionName = .*", 'versionName = "1.0.${System.getenv("VERSION_CODE")}"')
           FIM_PY
